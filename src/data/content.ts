@@ -63,10 +63,10 @@ export const content = {
             currentResearchTitle: "Current Manuscript",
 
             currentResearch: {
-                title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Readiness",
+                title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Oriented Use",
                 meta: "ITcon · Sole Author · Under Review",
                 description:
-                    "Reviews the state of the art across the complete transformation chain from 2D architectural plans through raster-to-vector conversion, 3D model generation, and BIM/IFC integration to Digital Twin readiness, and introduces a maturity framework, analytical pipeline, and eight comparison dimensions for positioning heterogeneous contributions across these stages.",
+                    "Reviews the state of the art in the transformation of 2D architectural plans into digital building models, covering raster-to-vector conversion, 3D model generation, and BIM/IFC integration while examining their implications for Digital Twin readiness. Introduces a maturity framework, an analytical pipeline, and eight comparison dimensions for systematically positioning heterogeneous research contributions.",   
                 href: site.publications.journal2026,
             }
         },
@@ -211,10 +211,10 @@ export const content = {
             currentResearchTitle: "Aktuelles Manuskript",
 
             currentResearch: {
-                title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Readiness",
+                title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Oriented Use",
                 meta: "ITcon · Alleinautor · In Review",
                 description:
-                    "Analysiert den Stand der Forschung entlang der vollständigen Transformationskette von 2D-Architekturplänen über Raster-to-Vector-Konvertierung, 3D-Modellerzeugung und BIM/IFC-Integration bis hin zur Digital-Twin-Readiness und führt hierfür klar abgegrenzte Reifegrade, eine analytische Pipeline sowie acht Vergleichsdimensionen zur Einordnung heterogener Forschungsbeiträge ein.",
+                    "Analysiert den Stand der Forschung zur Transformation von 2D-Architekturplänen in digitale Gebäudemodelle, einschließlich der Raster-to-Vector-Konvertierung, der 3D-Modellerzeugung und der BIM/IFC-Integration, und untersucht deren Bedeutung für die Digital-Twin-Readiness. Führt hierfür ein Reifegradmodell, eine analytische Pipeline sowie acht Vergleichsdimensionen zur systematischen Einordnung heterogener Forschungsbeiträge ein.",
                 href: site.publications.journal2026,
             },
         },
