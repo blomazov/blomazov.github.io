@@ -194,7 +194,15 @@ const homeUrl =
                                             </h4>
 
                                             <p class="publication-meta">
-                                                {publication.meta}
+                                                <a
+                                                    class="publication-venue-link"
+                                                    href={publication.venueHref}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                >
+                                                    {publication.venueLabel} ↗
+                                                </a>
+                                                <span> · {publication.meta}</span>
                                             </p>
 
                                             <p class="publication-description">
@@ -231,8 +239,16 @@ const homeUrl =
                                 {content.research.currentResearch.title}
                             </h4>
 
-                            <p class="publication-meta">
-                                {content.research.currentResearch.meta}
+                            <p>
+                                <a
+                                    class="publication-venue-link"
+                                    href={content.research.currentResearch.venueHref}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    {content.research.currentResearch.venueLabel} ↗
+                                </a>
+                                <span> · {content.research.currentResearch.meta}</span>
                             </p>
 
                             <p class="publication-description">

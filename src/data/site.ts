@@ -19,9 +19,15 @@ export const site = {
         cvEnglish: "/documents/cv.pdf",
     },
 
+    venues: {
+        wscg2026: "https://www.wscg.cz/",
+        ftc2026: "https://saiconference.com/Conferences/FTC2026",
+        itcon: "https://itcon.org/",
+    },
+
     publications: {
         wscg2026: "https://doi.org/10.24132/CSRN.2026-D73",
         ftc2026: null as string | null,
-        journal2026: null as string | null,
+        itconArticle: null as string | null,
     },
 } as const;

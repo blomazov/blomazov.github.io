@@ -537,6 +537,17 @@ h1 {
     flex: 0 0 auto;
 }
 
+.publication-venue-link {
+    color: var(--color-light);
+
+    text-decoration: none;
+}
+
+.publication-venue-link:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+}
+
 .text-link {
     flex: 0 0 auto;
 

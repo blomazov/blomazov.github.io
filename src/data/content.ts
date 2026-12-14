@@ -38,7 +38,7 @@ export const content = {
 
             paragraphs: [
                 "My previous research addressed the automated digitization of legacy architectural drawings, particularly symbol detection and raster-to-vector processing. My main contribution was a symbol-detection approach for 2D legacy floor plans that combines classical image processing with machine learning. The resulting work received an Honorable Mention at FTC 2026.",
-                "A state-of-the-art manuscript currently under review examines the broader transformation from architectural plans through vector representations and 3D building models to BIM/IFC representations and, ultimately, Digital Twin readiness.",
+                "A state-of-the-art article currently in press at ITcon examines the broader transformation from architectural plans through vector representations and 3D building models to BIM/IFC representations and, ultimately, Digital Twin readiness.",
             ],
 
             publicationsTitle: "Publications",
@@ -46,29 +46,35 @@ export const content = {
             publications: [
                 {
                     title: "Modular Raster-to-Vector Digitization of Architectural Floor Plans",
-                    meta: "WSCG 2026 · First Author · Published",
+                    venueLabel: "WSCG 2026",
+                    venueHref: site.venues.wscg2026,
+                    meta: "First Author · Published",
                     description:
                         "Presents a modular raster-to-vector pipeline for heterogeneous and often degraded legacy architectural drawings, together with an evidence chain for evaluation where comprehensive ground truth is limited or unavailable.",
                     href: site.publications.wscg2026,
                 },
                 {
                     title: "AI-Enhanced Template Matching for Symbol Detection in Technical Drawings",
-                    meta: "FTC 2026 · First Author · Presented · Honorable Mention",
+                    venueLabel: "FTC 2026",
+                    venueHref: site.venues.ftc2026,
+                    meta: "First Author · In Press · Honorable Mention",
                     description:
-                       "Combines template matching with an XGBoost classifier operating in feature space, where each candidate is represented by its similarity to the queried template rather than local patch appearance, outperforming neural patch baselines.",
+                        "Combines template matching with an XGBoost classifier operating in feature space, where each candidate is represented by its similarity to the queried template rather than local patch appearance, outperforming neural patch baselines.",
                     href: site.publications.ftc2026,
                 },
             ],
 
-            currentResearchTitle: "Current Manuscript",
+            currentResearchTitle: "Journal Article",
 
             currentResearch: {
                 title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Oriented Use",
-                meta: "ITcon · Sole Author · Under Review",
+                venueLabel: "ITcon",
+                venueHref: site.venues.itcon,
+                meta: "Sole Author · In Press",
                 description:
-                    "Reviews the state of the art in the transformation of 2D architectural plans into digital building models, covering raster-to-vector conversion, 3D model generation, and BIM/IFC integration while examining their implications for Digital Twin readiness. Introduces a maturity framework, an analytical pipeline, and eight comparison dimensions for systematically positioning heterogeneous research contributions.",   
-                href: site.publications.journal2026,
-            }
+                    "Reviews the state of the art in the transformation of 2D architectural plans into digital building models, covering raster-to-vector conversion, 3D model generation, and BIM/IFC integration while examining their implications for Digital Twin readiness. Introduces a maturity framework, an analytical pipeline, and eight comparison dimensions for systematically positioning heterogeneous research contributions.",
+                href: site.publications.itconArticle,
+            },
         },
 
         expertise: {
@@ -185,7 +191,7 @@ export const content = {
 
             paragraphs: [
                 "Meine bisherige Forschung befasste sich mit der automatisierten Digitalisierung bestehender Architekturpläne, insbesondere mit Symbolerkennung und Raster-to-Vector Transformation. Mein eigener Schwerpunkt lag auf der Entwicklung eines Verfahrens zur Symbolerkennung in 2D-Bestandsplänen, das klassische Bildverarbeitung mit Machine Learning kombiniert. Die daraus hervorgegangene Arbeit erhielt auf der FTC 2026 eine Honorable Mention.",
-                "Ein derzeit begutachtetes State-of-the-Art-Manuskript untersucht die übergeordnete Transformation von Architekturplänen über Vektorrepräsentationen und 3D-Gebäudemodelle bis hin zu BIM/IFC-Repräsentationen und schließlich zur Digital-Twin-Readiness.",
+                "Ein zur Veröffentlichung bei ITcon angenommener State-of-the-Art-Beitrag untersucht die übergeordnete Transformation von Architekturplänen über Vektorrepräsentationen und 3D-Gebäudemodelle bis hin zu BIM/IFC-Repräsentationen und schließlich zur Digital-Twin-Readiness.",
             ],
 
 
@@ -194,14 +200,18 @@ export const content = {
             publications: [
                 {
                     title: "Modular Raster-to-Vector Digitization of Architectural Floor Plans",
-                    meta: "WSCG 2026 · Erstautor · Veröffentlicht",
+                    venueLabel: "WSCG 2026",
+                    venueHref: site.venues.wscg2026,
+                    meta: "Erstautor · Veröffentlicht",
                     description:
                         "Stellt eine modulare Raster-to-Vector-Pipeline für heterogene und häufig degradierte Bestandspläne sowie eine Evidenzkette zur Evaluation vor, wenn umfassende Ground Truth nur eingeschränkt oder nicht verfügbar ist.",
                     href: site.publications.wscg2026,
                 },
                 {
                     title: "AI-Enhanced Template Matching for Symbol Detection in Technical Drawings",
-                    meta: "FTC 2026 · Erstautor · Präsentiert · Honorable Mention",
+                    venueLabel: "FTC 2026",
+                    venueHref: site.venues.ftc2026,
+                    meta: "Erstautor · Im Druck · Honorable Mention",
                     description:
                         "Kombiniert Template Matching mit einem XGBoost-Klassifikator, der im Merkmalsraum arbeitet. Dabei wird jede Kandidatenregion über ihre Ähnlichkeit zum jeweils abgefragten Template repräsentiert statt über das lokale Erscheinungsbild des Bildausschnitts; der Ansatz übertrifft damit neuronale Patch-Baselines.",
                     href: site.publications.ftc2026,
@@ -212,7 +222,9 @@ export const content = {
 
             currentResearch: {
                 title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Oriented Use",
-                meta: "ITcon · Alleinautor · In Review",
+                venueLabel: "ITcon",
+                venueHref: site.venues.itcon,
+                meta: "Alleinautor · Im Druck",
                 description:
                     "Analysiert den Stand der Forschung zur Transformation von 2D-Architekturplänen in digitale Gebäudemodelle, einschließlich der Raster-to-Vector-Konvertierung, der 3D-Modellerzeugung und der BIM/IFC-Integration, und untersucht deren Bedeutung für die Digital-Twin-Readiness. Führt hierfür ein Reifegradmodell, eine analytische Pipeline sowie acht Vergleichsdimensionen zur systematischen Einordnung heterogener Forschungsbeiträge ein.",
                 href: site.publications.journal2026,
