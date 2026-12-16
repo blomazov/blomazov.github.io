@@ -28,6 +28,6 @@ export const site = {
     publications: {
         wscg2026: "https://doi.org/10.24132/CSRN.2026-D73",
         ftc2026: null as string | null,
-        itconArticle: null as string | null,
+        itconArticle: "https://doi.org/10.36680/j.itcon.2026.065",
     },
 } as const;
