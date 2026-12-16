@@ -227,7 +227,7 @@ export const content = {
                 meta: "Alleinautor · Im Druck",
                 description:
                     "Analysiert den Stand der Forschung zur Transformation von 2D-Architekturplänen in digitale Gebäudemodelle, einschließlich der Raster-to-Vector-Konvertierung, der 3D-Modellerzeugung und der BIM/IFC-Integration, und untersucht deren Bedeutung für die Digital-Twin-Readiness. Führt hierfür ein Reifegradmodell, eine analytische Pipeline sowie acht Vergleichsdimensionen zur systematischen Einordnung heterogener Forschungsbeiträge ein.",
-                href: site.publications.journal2026,
+                href: site.publications.itconArticle,
             },
         },
 

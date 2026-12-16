@@ -232,7 +232,6 @@ const homeUrl =
                     <h3>
                         {content.research.currentResearchTitle}
                     </h3>
-
                     <article class="publication">
                         <div class="publication-content">
                             <h4>
@@ -255,6 +254,19 @@ const homeUrl =
                                 {content.research.currentResearch.description}
                             </p>
                         </div>
+
+                        {
+                            content.research.currentResearch.href && (
+                                <a
+                                    class="text-link"
+                                    href={content.research.currentResearch.href}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    DOI ↗
+                                </a>
+                            )
+                        }
                     </article>
                 </div>
             </div>
