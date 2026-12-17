@@ -440,8 +440,13 @@ const homeUrl =
 <footer class="site-footer">
     <div class="container footer-inner">
         <span>
-            © {new Date().getFullYear()} Borys Lomazov
+            © <span id="current-year">{new Date().getFullYear()}</span> Borys Lomazov
         </span>
+
+        <script is:inline>
+            document.getElementById("current-year").textContent =
+                new Date().getFullYear().toString();
+        </script>
 
         <span>
             {content.footer}
