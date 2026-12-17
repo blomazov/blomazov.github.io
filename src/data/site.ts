@@ -22,7 +22,7 @@ export const site = {
     venues: {
         wscg2026: "https://www.wscg.cz/",
         ftc2026: "https://saiconference.com/Conferences/FTC2026",
-        itcon: "https://itcon.org/",
+        itcon: "https://itcon.org/volume/2026",
     },
 
     publications: {

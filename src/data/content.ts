@@ -38,7 +38,7 @@ export const content = {
 
             paragraphs: [
                 "My previous research addressed the automated digitization of legacy architectural drawings, particularly symbol detection and raster-to-vector processing. My main contribution was a symbol-detection approach for 2D legacy floor plans that combines classical image processing with machine learning. The resulting work received an Honorable Mention at FTC 2026.",
-                "A state-of-the-art article currently in press at ITcon examines the broader transformation from architectural plans through vector representations and 3D building models to BIM/IFC representations and, ultimately, Digital Twin readiness.",
+                "A state-of-the-art article published in ITcon examines the broader transformation from architectural plans through vector representations and 3D building models to BIM/IFC representations and, ultimately, Digital Twin readiness.",
             ],
 
             publicationsTitle: "Publications",
@@ -68,9 +68,9 @@ export const content = {
 
             currentResearch: {
                 title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Oriented Use",
-                venueLabel: "ITcon",
+                venueLabel: "ITcon 2026",
                 venueHref: site.venues.itcon,
-                meta: "Sole Author · In Press",
+                meta: "Sole Author · Published",
                 description:
                     "Reviews the state of the art in the transformation of 2D architectural plans into digital building models, covering raster-to-vector conversion, 3D model generation, and BIM/IFC integration while examining their implications for Digital Twin readiness. Introduces a maturity framework, an analytical pipeline, and eight comparison dimensions for systematically positioning heterogeneous research contributions.",
                 href: site.publications.itconArticle,
@@ -191,7 +191,7 @@ export const content = {
 
             paragraphs: [
                 "Meine bisherige Forschung befasste sich mit der automatisierten Digitalisierung bestehender Architekturpläne, insbesondere mit Symbolerkennung und Raster-to-Vector Transformation. Mein eigener Schwerpunkt lag auf der Entwicklung eines Verfahrens zur Symbolerkennung in 2D-Bestandsplänen, das klassische Bildverarbeitung mit Machine Learning kombiniert. Die daraus hervorgegangene Arbeit erhielt auf der FTC 2026 eine Honorable Mention.",
-                "Ein zur Veröffentlichung bei ITcon angenommener State-of-the-Art-Beitrag untersucht die übergeordnete Transformation von Architekturplänen über Vektorrepräsentationen und 3D-Gebäudemodelle bis hin zu BIM/IFC-Repräsentationen und schließlich zur Digital-Twin-Readiness.",
+                "Ein in ITcon veröffentlichter State-of-the-Art-Beitrag untersucht die übergeordnete Transformation von Architekturplänen über Vektorrepräsentationen und 3D-Gebäudemodelle bis hin zu BIM/IFC-Repräsentationen und schließlich zur Digital-Twin-Readiness.",
             ],
 
 
@@ -222,9 +222,9 @@ export const content = {
 
             currentResearch: {
                 title: "From Architectural Plans to Digital Building Models: Raster-to-Vector Conversion, BIM/IFC Integration, and Digital Twin Oriented Use",
-                venueLabel: "ITcon",
+                venueLabel: "ITcon 2026",
                 venueHref: site.venues.itcon,
-                meta: "Alleinautor · Im Druck",
+                meta: "Alleinautor · Veröffentlicht",
                 description:
                     "Analysiert den Stand der Forschung zur Transformation von 2D-Architekturplänen in digitale Gebäudemodelle, einschließlich der Raster-to-Vector-Konvertierung, der 3D-Modellerzeugung und der BIM/IFC-Integration, und untersucht deren Bedeutung für die Digital-Twin-Readiness. Führt hierfür ein Reifegradmodell, eine analytische Pipeline sowie acht Vergleichsdimensionen zur systematischen Einordnung heterogener Forschungsbeiträge ein.",
                 href: site.publications.itconArticle,
